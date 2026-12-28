@@ -1,0 +1,9 @@
+{
+  "uuid": "digital-eye-mini@digitaleye",
+  "name": "Digital Eye Mini",
+  "description": "Animated eye: cursor tracking, blinking and autonomous gaze / Анимированный глаз без фонового дождя.",
+  "version": "1.0.0",
+  "prevent-decorations": true,
+  "max-instances": 5,
+  "icon": "applications-graphics"
+}

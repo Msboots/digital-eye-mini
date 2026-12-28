@@ -1,0 +1,5 @@
+{
+  "size": {"type":"spinbutton","default":150,"min":64,"max":300,"step":10,"units":"px","description":"Размер мини-глаза"},
+  "follow": {"type":"switch","default":true,"description":"Следить за мышкой"},
+  "animation": {"type":"switch","default":true,"description":"Анимация глаза и моргание"}
+}
